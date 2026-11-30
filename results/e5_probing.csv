@@ -1,0 +1,4 @@
+scenario,amount_buckets,date_buckets,queries,days_at_quota
+No prior knowledge,1227,122,16769,335.38
+"Amount within +/-20%, due within +/-30 d",41,20,98,1.96
+"Amount within +/-5%, due within +/-7 d",11,5,8,0.16

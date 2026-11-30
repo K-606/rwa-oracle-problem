@@ -1,0 +1,29 @@
+scheme,pattern,flagged,n,rate
+Exact document hash,biweekly_fixed,0,2732,0.0
+Exact document hash,monthly_fixed,0,1493,0.0
+Exact document hash,monthly_variable,0,1539,0.0
+Exact document hash,oneoff,0,1138,0.0
+Exact document hash,weekly_fixed,0,5318,0.0
+Exact document hash,weekly_variable,0,6471,0.0
+Exact document hash,ALL,0,18691,0.0
+Key-field hash,biweekly_fixed,0,2732,0.0
+Key-field hash,monthly_fixed,0,1493,0.0
+Key-field hash,monthly_variable,0,1539,0.0
+Key-field hash,oneoff,0,1138,0.0
+Key-field hash,weekly_fixed,0,5318,0.0
+Key-field hash,weekly_variable,0,6471,0.0
+Key-field hash,ALL,0,18691,0.0
+"Anchored, exact",biweekly_fixed,0,2732,0.0
+"Anchored, exact",monthly_fixed,0,1493,0.0
+"Anchored, exact",monthly_variable,0,1539,0.0
+"Anchored, exact",oneoff,0,1138,0.0
+"Anchored, exact",weekly_fixed,0,5318,0.0
+"Anchored, exact",weekly_variable,0,6471,0.0
+"Anchored, exact",ALL,0,18691,0.0
+"Anchored, bucketed (eps=0.01, W=3d)",biweekly_fixed,0,2732,0.0
+"Anchored, bucketed (eps=0.01, W=3d)",monthly_fixed,0,1493,0.0
+"Anchored, bucketed (eps=0.01, W=3d)",monthly_variable,0,1539,0.0
+"Anchored, bucketed (eps=0.01, W=3d)",oneoff,1,1138,0.0008787346221441124
+"Anchored, bucketed (eps=0.01, W=3d)",weekly_fixed,0,5318,0.0
+"Anchored, bucketed (eps=0.01, W=3d)",weekly_variable,0,6471,0.0
+"Anchored, bucketed (eps=0.01, W=3d)",ALL,1,18691,5.3501685303087046e-05

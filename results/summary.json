@@ -1,0 +1,1215 @@
+{
+  "book_size": 18691,
+  "patterns": {
+    "weekly_variable": 6471,
+    "weekly_fixed": 5318,
+    "biweekly_fixed": 2732,
+    "oneoff": 1138,
+    "monthly_fixed": 1493,
+    "monthly_variable": 1539
+  },
+  "e1": [
+    {
+      "group": "confirmable",
+      "manipulation": "Identical resubmission",
+      "scheme": "Exact document hash",
+      "detected": 2000,
+      "n": 2000,
+      "rate": 1.0,
+      "ci_lo": 0.9980828823994873,
+      "ci_hi": 1.0
+    },
+    {
+      "group": "confirmable",
+      "manipulation": "Identical resubmission",
+      "scheme": "Key-field hash",
+      "detected": 2000,
+      "n": 2000,
+      "rate": 1.0,
+      "ci_lo": 0.9980828823994873,
+      "ci_hi": 1.0
+    },
+    {
+      "group": "confirmable",
+      "manipulation": "Identical resubmission",
+      "scheme": "Anchored, exact",
+      "detected": 2000,
+      "n": 2000,
+      "rate": 1.0,
+      "ci_lo": 0.9980828823994873,
+      "ci_hi": 1.0
+    },
+    {
+      "group": "confirmable",
+      "manipulation": "Identical resubmission",
+      "scheme": "Anchored, bucketed (eps=0.01, W=3d)",
+      "detected": 2000,
+      "n": 2000,
+      "rate": 1.0,
+      "ci_lo": 0.9980828823994873,
+      "ci_hi": 1.0
+    },
+    {
+      "group": "confirmable",
+      "manipulation": "Reformatted names/IDs/dates",
+      "scheme": "Exact document hash",
+      "detected": 0,
+      "n": 2000,
+      "rate": 0.0,
+      "ci_lo": 0.0,
+      "ci_hi": 0.0019171176005129348
+    },
+    {
+      "group": "confirmable",
+      "manipulation": "Reformatted names/IDs/dates",
+      "scheme": "Key-field hash",
+      "detected": 2000,
+      "n": 2000,
+      "rate": 1.0,
+      "ci_lo": 0.9980828823994873,
+      "ci_hi": 1.0
+    },
+    {
+      "group": "confirmable",
+      "manipulation": "Reformatted names/IDs/dates",
+      "scheme": "Anchored, exact",
+      "detected": 2000,
+      "n": 2000,
+      "rate": 1.0,
+      "ci_lo": 0.9980828823994873,
+      "ci_hi": 1.0
+    },
+    {
+      "group": "confirmable",
+      "manipulation": "Reformatted names/IDs/dates",
+      "scheme": "Anchored, bucketed (eps=0.01, W=3d)",
+      "detected": 2000,
+      "n": 2000,
+      "rate": 1.0,
+      "ci_lo": 0.9980828823994873,
+      "ci_hi": 1.0
+    },
+    {
+      "group": "confirmable",
+      "manipulation": "New invoice number",
+      "scheme": "Exact document hash",
+      "detected": 0,
+      "n": 2000,
+      "rate": 0.0,
+      "ci_lo": 0.0,
+      "ci_hi": 0.0019171176005129348
+    },
+    {
+      "group": "confirmable",
+      "manipulation": "New invoice number",
+      "scheme": "Key-field hash",
+      "detected": 0,
+      "n": 2000,
+      "rate": 0.0,
+      "ci_lo": 0.0,
+      "ci_hi": 0.0019171176005129348
+    },
+    {
+      "group": "confirmable",
+      "manipulation": "New invoice number",
+      "scheme": "Anchored, exact",
+      "detected": 2000,
+      "n": 2000,
+      "rate": 1.0,
+      "ci_lo": 0.9980828823994873,
+      "ci_hi": 1.0
+    },
+    {
+      "group": "confirmable",
+      "manipulation": "New invoice number",
+      "scheme": "Anchored, bucketed (eps=0.01, W=3d)",
+      "detected": 2000,
+      "n": 2000,
+      "rate": 1.0,
+      "ci_lo": 0.9980828823994873,
+      "ci_hi": 1.0
+    },
+    {
+      "group": "confirmable",
+      "manipulation": "Reworded line items",
+      "scheme": "Exact document hash",
+      "detected": 0,
+      "n": 2000,
+      "rate": 0.0,
+      "ci_lo": 0.0,
+      "ci_hi": 0.0019171176005129348
+    },
+    {
+      "group": "confirmable",
+      "manipulation": "Reworded line items",
+      "scheme": "Key-field hash",
+      "detected": 2000,
+      "n": 2000,
+      "rate": 1.0,
+      "ci_lo": 0.9980828823994873,
+      "ci_hi": 1.0
+    },
+    {
+      "group": "confirmable",
+      "manipulation": "Reworded line items",
+      "scheme": "Anchored, exact",
+      "detected": 2000,
+      "n": 2000,
+      "rate": 1.0,
+      "ci_lo": 0.9980828823994873,
+      "ci_hi": 1.0
+    },
+    {
+      "group": "confirmable",
+      "manipulation": "Reworded line items",
+      "scheme": "Anchored, bucketed (eps=0.01, W=3d)",
+      "detected": 2000,
+      "n": 2000,
+      "rate": 1.0,
+      "ci_lo": 0.9980828823994873,
+      "ci_hi": 1.0
+    },
+    {
+      "group": "confirmable",
+      "manipulation": "Shifted issue date",
+      "scheme": "Exact document hash",
+      "detected": 0,
+      "n": 2000,
+      "rate": 0.0,
+      "ci_lo": 0.0,
+      "ci_hi": 0.0019171176005129348
+    },
+    {
+      "group": "confirmable",
+      "manipulation": "Shifted issue date",
+      "scheme": "Key-field hash",
+      "detected": 0,
+      "n": 2000,
+      "rate": 0.0,
+      "ci_lo": 0.0,
+      "ci_hi": 0.0019171176005129348
+    },
+    {
+      "group": "confirmable",
+      "manipulation": "Shifted issue date",
+      "scheme": "Anchored, exact",
+      "detected": 2000,
+      "n": 2000,
+      "rate": 1.0,
+      "ci_lo": 0.9980828823994873,
+      "ci_hi": 1.0
+    },
+    {
+      "group": "confirmable",
+      "manipulation": "Shifted issue date",
+      "scheme": "Anchored, bucketed (eps=0.01, W=3d)",
+      "detected": 2000,
+      "n": 2000,
+      "rate": 1.0,
+      "ci_lo": 0.9980828823994873,
+      "ci_hi": 1.0
+    },
+    {
+      "group": "confirmable",
+      "manipulation": "Amount changed < 1%",
+      "scheme": "Exact document hash",
+      "detected": 0,
+      "n": 2000,
+      "rate": 0.0,
+      "ci_lo": 0.0,
+      "ci_hi": 0.0019171176005129348
+    },
+    {
+      "group": "confirmable",
+      "manipulation": "Amount changed < 1%",
+      "scheme": "Key-field hash",
+      "detected": 0,
+      "n": 2000,
+      "rate": 0.0,
+      "ci_lo": 0.0,
+      "ci_hi": 0.0019171176005129348
+    },
+    {
+      "group": "confirmable",
+      "manipulation": "Amount changed < 1%",
+      "scheme": "Anchored, exact",
+      "detected": 0,
+      "n": 2000,
+      "rate": 0.0,
+      "ci_lo": 0.0,
+      "ci_hi": 0.0019171176005129348
+    },
+    {
+      "group": "confirmable",
+      "manipulation": "Amount changed < 1%",
+      "scheme": "Anchored, bucketed (eps=0.01, W=3d)",
+      "detected": 2000,
+      "n": 2000,
+      "rate": 1.0,
+      "ci_lo": 0.9980828823994873,
+      "ci_hi": 1.0
+    },
+    {
+      "group": "confirmable",
+      "manipulation": "Due date moved 1-3 days",
+      "scheme": "Exact document hash",
+      "detected": 0,
+      "n": 2000,
+      "rate": 0.0,
+      "ci_lo": 0.0,
+      "ci_hi": 0.0019171176005129348
+    },
+    {
+      "group": "confirmable",
+      "manipulation": "Due date moved 1-3 days",
+      "scheme": "Key-field hash",
+      "detected": 2000,
+      "n": 2000,
+      "rate": 1.0,
+      "ci_lo": 0.9980828823994873,
+      "ci_hi": 1.0
+    },
+    {
+      "group": "confirmable",
+      "manipulation": "Due date moved 1-3 days",
+      "scheme": "Anchored, exact",
+      "detected": 0,
+      "n": 2000,
+      "rate": 0.0,
+      "ci_lo": 0.0,
+      "ci_hi": 0.0019171176005129348
+    },
+    {
+      "group": "confirmable",
+      "manipulation": "Due date moved 1-3 days",
+      "scheme": "Anchored, bucketed (eps=0.01, W=3d)",
+      "detected": 2000,
+      "n": 2000,
+      "rate": 1.0,
+      "ci_lo": 0.9980828823994873,
+      "ci_hi": 1.0
+    },
+    {
+      "group": "confirmable",
+      "manipulation": "All of the above combined",
+      "scheme": "Exact document hash",
+      "detected": 0,
+      "n": 2000,
+      "rate": 0.0,
+      "ci_lo": 0.0,
+      "ci_hi": 0.0019171176005129348
+    },
+    {
+      "group": "confirmable",
+      "manipulation": "All of the above combined",
+      "scheme": "Key-field hash",
+      "detected": 0,
+      "n": 2000,
+      "rate": 0.0,
+      "ci_lo": 0.0,
+      "ci_hi": 0.0019171176005129348
+    },
+    {
+      "group": "confirmable",
+      "manipulation": "All of the above combined",
+      "scheme": "Anchored, exact",
+      "detected": 0,
+      "n": 2000,
+      "rate": 0.0,
+      "ci_lo": 0.0,
+      "ci_hi": 0.0019171176005129348
+    },
+    {
+      "group": "confirmable",
+      "manipulation": "All of the above combined",
+      "scheme": "Anchored, bucketed (eps=0.01, W=3d)",
+      "detected": 2000,
+      "n": 2000,
+      "rate": 1.0,
+      "ci_lo": 0.9980828823994873,
+      "ci_hi": 1.0
+    },
+    {
+      "group": "out_of_model",
+      "manipulation": "Split into two invoices",
+      "scheme": "Exact document hash",
+      "detected": 0,
+      "n": 2000,
+      "rate": 0.0,
+      "ci_lo": 0.0,
+      "ci_hi": 0.0019171176005129348
+    },
+    {
+      "group": "out_of_model",
+      "manipulation": "Split into two invoices",
+      "scheme": "Key-field hash",
+      "detected": 0,
+      "n": 2000,
+      "rate": 0.0,
+      "ci_lo": 0.0,
+      "ci_hi": 0.0019171176005129348
+    },
+    {
+      "group": "out_of_model",
+      "manipulation": "Split into two invoices",
+      "scheme": "Anchored, exact",
+      "detected": 0,
+      "n": 2000,
+      "rate": 0.0,
+      "ci_lo": 0.0,
+      "ci_hi": 0.0019171176005129348
+    },
+    {
+      "group": "out_of_model",
+      "manipulation": "Split into two invoices",
+      "scheme": "Anchored, bucketed (eps=0.01, W=3d)",
+      "detected": 0,
+      "n": 2000,
+      "rate": 0.0,
+      "ci_lo": 0.0,
+      "ci_hi": 0.0019171176005129348
+    },
+    {
+      "group": "out_of_model",
+      "manipulation": "Amount changed 5-15%",
+      "scheme": "Exact document hash",
+      "detected": 0,
+      "n": 2000,
+      "rate": 0.0,
+      "ci_lo": 0.0,
+      "ci_hi": 0.0019171176005129348
+    },
+    {
+      "group": "out_of_model",
+      "manipulation": "Amount changed 5-15%",
+      "scheme": "Key-field hash",
+      "detected": 0,
+      "n": 2000,
+      "rate": 0.0,
+      "ci_lo": 0.0,
+      "ci_hi": 0.0019171176005129348
+    },
+    {
+      "group": "out_of_model",
+      "manipulation": "Amount changed 5-15%",
+      "scheme": "Anchored, exact",
+      "detected": 0,
+      "n": 2000,
+      "rate": 0.0,
+      "ci_lo": 0.0,
+      "ci_hi": 0.0019171176005129348
+    },
+    {
+      "group": "out_of_model",
+      "manipulation": "Amount changed 5-15%",
+      "scheme": "Anchored, bucketed (eps=0.01, W=3d)",
+      "detected": 0,
+      "n": 2000,
+      "rate": 0.0,
+      "ci_lo": 0.0,
+      "ci_hi": 0.0019171176005129348
+    },
+    {
+      "group": "out_of_model",
+      "manipulation": "Due date moved 10-30 days",
+      "scheme": "Exact document hash",
+      "detected": 0,
+      "n": 2000,
+      "rate": 0.0,
+      "ci_lo": 0.0,
+      "ci_hi": 0.0019171176005129348
+    },
+    {
+      "group": "out_of_model",
+      "manipulation": "Due date moved 10-30 days",
+      "scheme": "Key-field hash",
+      "detected": 2000,
+      "n": 2000,
+      "rate": 1.0,
+      "ci_lo": 0.9980828823994873,
+      "ci_hi": 1.0
+    },
+    {
+      "group": "out_of_model",
+      "manipulation": "Due date moved 10-30 days",
+      "scheme": "Anchored, exact",
+      "detected": 0,
+      "n": 2000,
+      "rate": 0.0,
+      "ci_lo": 0.0,
+      "ci_hi": 0.0019171176005129348
+    },
+    {
+      "group": "out_of_model",
+      "manipulation": "Due date moved 10-30 days",
+      "scheme": "Anchored, bucketed (eps=0.01, W=3d)",
+      "detected": 0,
+      "n": 2000,
+      "rate": 0.0,
+      "ci_lo": 0.0,
+      "ci_hi": 0.0019171176005129348
+    },
+    {
+      "group": "out_of_model",
+      "manipulation": "Affiliate seller entity",
+      "scheme": "Exact document hash",
+      "detected": 0,
+      "n": 2000,
+      "rate": 0.0,
+      "ci_lo": 0.0,
+      "ci_hi": 0.0019171176005129348
+    },
+    {
+      "group": "out_of_model",
+      "manipulation": "Affiliate seller entity",
+      "scheme": "Key-field hash",
+      "detected": 0,
+      "n": 2000,
+      "rate": 0.0,
+      "ci_lo": 0.0,
+      "ci_hi": 0.0019171176005129348
+    },
+    {
+      "group": "out_of_model",
+      "manipulation": "Affiliate seller entity",
+      "scheme": "Anchored, exact",
+      "detected": 0,
+      "n": 2000,
+      "rate": 0.0,
+      "ci_lo": 0.0,
+      "ci_hi": 0.0019171176005129348
+    },
+    {
+      "group": "out_of_model",
+      "manipulation": "Affiliate seller entity",
+      "scheme": "Anchored, bucketed (eps=0.01, W=3d)",
+      "detected": 0,
+      "n": 2000,
+      "rate": 0.0,
+      "ci_lo": 0.0,
+      "ci_hi": 0.0019171176005129348
+    }
+  ],
+  "e2_by_pattern": [
+    {
+      "scheme": "Exact document hash",
+      "pattern": "biweekly_fixed",
+      "flagged": 0,
+      "n": 2732,
+      "rate": 0.0
+    },
+    {
+      "scheme": "Exact document hash",
+      "pattern": "monthly_fixed",
+      "flagged": 0,
+      "n": 1493,
+      "rate": 0.0
+    },
+    {
+      "scheme": "Exact document hash",
+      "pattern": "monthly_variable",
+      "flagged": 0,
+      "n": 1539,
+      "rate": 0.0
+    },
+    {
+      "scheme": "Exact document hash",
+      "pattern": "oneoff",
+      "flagged": 0,
+      "n": 1138,
+      "rate": 0.0
+    },
+    {
+      "scheme": "Exact document hash",
+      "pattern": "weekly_fixed",
+      "flagged": 0,
+      "n": 5318,
+      "rate": 0.0
+    },
+    {
+      "scheme": "Exact document hash",
+      "pattern": "weekly_variable",
+      "flagged": 0,
+      "n": 6471,
+      "rate": 0.0
+    },
+    {
+      "scheme": "Exact document hash",
+      "pattern": "ALL",
+      "flagged": 0,
+      "n": 18691,
+      "rate": 0.0
+    },
+    {
+      "scheme": "Key-field hash",
+      "pattern": "biweekly_fixed",
+      "flagged": 0,
+      "n": 2732,
+      "rate": 0.0
+    },
+    {
+      "scheme": "Key-field hash",
+      "pattern": "monthly_fixed",
+      "flagged": 0,
+      "n": 1493,
+      "rate": 0.0
+    },
+    {
+      "scheme": "Key-field hash",
+      "pattern": "monthly_variable",
+      "flagged": 0,
+      "n": 1539,
+      "rate": 0.0
+    },
+    {
+      "scheme": "Key-field hash",
+      "pattern": "oneoff",
+      "flagged": 0,
+      "n": 1138,
+      "rate": 0.0
+    },
+    {
+      "scheme": "Key-field hash",
+      "pattern": "weekly_fixed",
+      "flagged": 0,
+      "n": 5318,
+      "rate": 0.0
+    },
+    {
+      "scheme": "Key-field hash",
+      "pattern": "weekly_variable",
+      "flagged": 0,
+      "n": 6471,
+      "rate": 0.0
+    },
+    {
+      "scheme": "Key-field hash",
+      "pattern": "ALL",
+      "flagged": 0,
+      "n": 18691,
+      "rate": 0.0
+    },
+    {
+      "scheme": "Anchored, exact",
+      "pattern": "biweekly_fixed",
+      "flagged": 0,
+      "n": 2732,
+      "rate": 0.0
+    },
+    {
+      "scheme": "Anchored, exact",
+      "pattern": "monthly_fixed",
+      "flagged": 0,
+      "n": 1493,
+      "rate": 0.0
+    },
+    {
+      "scheme": "Anchored, exact",
+      "pattern": "monthly_variable",
+      "flagged": 0,
+      "n": 1539,
+      "rate": 0.0
+    },
+    {
+      "scheme": "Anchored, exact",
+      "pattern": "oneoff",
+      "flagged": 0,
+      "n": 1138,
+      "rate": 0.0
+    },
+    {
+      "scheme": "Anchored, exact",
+      "pattern": "weekly_fixed",
+      "flagged": 0,
+      "n": 5318,
+      "rate": 0.0
+    },
+    {
+      "scheme": "Anchored, exact",
+      "pattern": "weekly_variable",
+      "flagged": 0,
+      "n": 6471,
+      "rate": 0.0
+    },
+    {
+      "scheme": "Anchored, exact",
+      "pattern": "ALL",
+      "flagged": 0,
+      "n": 18691,
+      "rate": 0.0
+    },
+    {
+      "scheme": "Anchored, bucketed (eps=0.01, W=3d)",
+      "pattern": "biweekly_fixed",
+      "flagged": 0,
+      "n": 2732,
+      "rate": 0.0
+    },
+    {
+      "scheme": "Anchored, bucketed (eps=0.01, W=3d)",
+      "pattern": "monthly_fixed",
+      "flagged": 0,
+      "n": 1493,
+      "rate": 0.0
+    },
+    {
+      "scheme": "Anchored, bucketed (eps=0.01, W=3d)",
+      "pattern": "monthly_variable",
+      "flagged": 0,
+      "n": 1539,
+      "rate": 0.0
+    },
+    {
+      "scheme": "Anchored, bucketed (eps=0.01, W=3d)",
+      "pattern": "oneoff",
+      "flagged": 1,
+      "n": 1138,
+      "rate": 0.0008787346221441124
+    },
+    {
+      "scheme": "Anchored, bucketed (eps=0.01, W=3d)",
+      "pattern": "weekly_fixed",
+      "flagged": 0,
+      "n": 5318,
+      "rate": 0.0
+    },
+    {
+      "scheme": "Anchored, bucketed (eps=0.01, W=3d)",
+      "pattern": "weekly_variable",
+      "flagged": 0,
+      "n": 6471,
+      "rate": 0.0
+    },
+    {
+      "scheme": "Anchored, bucketed (eps=0.01, W=3d)",
+      "pattern": "ALL",
+      "flagged": 1,
+      "n": 18691,
+      "rate": 5.3501685303087046e-05
+    }
+  ],
+  "e2_sweep": [
+    {
+      "eps": 0.0025,
+      "W": 1,
+      "fp_rate": 0.0,
+      "detection": 0.106
+    },
+    {
+      "eps": 0.0025,
+      "W": 2,
+      "fp_rate": 0.0,
+      "detection": 0.23
+    },
+    {
+      "eps": 0.0025,
+      "W": 3,
+      "fp_rate": 0.0,
+      "detection": 0.28
+    },
+    {
+      "eps": 0.0025,
+      "W": 5,
+      "fp_rate": 0.12797603124498422,
+      "detection": 0.28
+    },
+    {
+      "eps": 0.0025,
+      "W": 7,
+      "fp_rate": 0.16596222781017603,
+      "detection": 0.28
+    },
+    {
+      "eps": 0.0025,
+      "W": 14,
+      "fp_rate": 0.33449253651490024,
+      "detection": 0.28
+    },
+    {
+      "eps": 0.005,
+      "W": 1,
+      "fp_rate": 0.0,
+      "detection": 0.235
+    },
+    {
+      "eps": 0.005,
+      "W": 2,
+      "fp_rate": 0.0,
+      "detection": 0.583
+    },
+    {
+      "eps": 0.005,
+      "W": 3,
+      "fp_rate": 0.0,
+      "detection": 0.707
+    },
+    {
+      "eps": 0.005,
+      "W": 5,
+      "fp_rate": 0.14145845594136217,
+      "detection": 0.707
+    },
+    {
+      "eps": 0.005,
+      "W": 7,
+      "fp_rate": 0.18618586485474292,
+      "detection": 0.707
+    },
+    {
+      "eps": 0.005,
+      "W": 14,
+      "fp_rate": 0.36825209994114816,
+      "detection": 0.707
+    },
+    {
+      "eps": 0.01,
+      "W": 1,
+      "fp_rate": 5.3501685303087046e-05,
+      "detection": 0.338
+    },
+    {
+      "eps": 0.01,
+      "W": 2,
+      "fp_rate": 5.3501685303087046e-05,
+      "detection": 0.832
+    },
+    {
+      "eps": 0.01,
+      "W": 3,
+      "fp_rate": 5.3501685303087046e-05,
+      "detection": 1.0
+    },
+    {
+      "eps": 0.01,
+      "W": 5,
+      "fp_rate": 0.16334064523032477,
+      "detection": 1.0
+    },
+    {
+      "eps": 0.01,
+      "W": 7,
+      "fp_rate": 0.2143812530094698,
+      "detection": 1.0
+    },
+    {
+      "eps": 0.01,
+      "W": 14,
+      "fp_rate": 0.4147450644695308,
+      "detection": 1.0
+    },
+    {
+      "eps": 0.02,
+      "W": 1,
+      "fp_rate": 5.3501685303087046e-05,
+      "detection": 0.338
+    },
+    {
+      "eps": 0.02,
+      "W": 2,
+      "fp_rate": 5.3501685303087046e-05,
+      "detection": 0.832
+    },
+    {
+      "eps": 0.02,
+      "W": 3,
+      "fp_rate": 5.3501685303087046e-05,
+      "detection": 1.0
+    },
+    {
+      "eps": 0.02,
+      "W": 5,
+      "fp_rate": 0.1982772457332406,
+      "detection": 1.0
+    },
+    {
+      "eps": 0.02,
+      "W": 7,
+      "fp_rate": 0.2555240490075437,
+      "detection": 1.0
+    },
+    {
+      "eps": 0.02,
+      "W": 14,
+      "fp_rate": 0.4659461773045851,
+      "detection": 1.0
+    },
+    {
+      "eps": 0.05,
+      "W": 1,
+      "fp_rate": 5.3501685303087046e-05,
+      "detection": 0.338
+    },
+    {
+      "eps": 0.05,
+      "W": 2,
+      "fp_rate": 0.00010700337060617409,
+      "detection": 0.832
+    },
+    {
+      "eps": 0.05,
+      "W": 3,
+      "fp_rate": 0.00010700337060617409,
+      "detection": 1.0
+    },
+    {
+      "eps": 0.05,
+      "W": 5,
+      "fp_rate": 0.24295115296131828,
+      "detection": 1.0
+    },
+    {
+      "eps": 0.05,
+      "W": 7,
+      "fp_rate": 0.3044780910598684,
+      "detection": 1.0
+    },
+    {
+      "eps": 0.05,
+      "W": 14,
+      "fp_rate": 0.5216949333904018,
+      "detection": 1.0
+    }
+  ],
+  "e3": [
+    {
+      "penetration": 0.1,
+      "pieces": 2,
+      "exposure_check": false,
+      "n_legit": 1889,
+      "fp": 0,
+      "fp_rate": 0.0,
+      "n_fraud": 400,
+      "detected": 0,
+      "detection": 0.0,
+      "overfinancing": NaN,
+      "detected_overfinancing": NaN
+    },
+    {
+      "penetration": 0.1,
+      "pieces": 2,
+      "exposure_check": true,
+      "n_legit": 1889,
+      "fp": 0,
+      "fp_rate": 0.0,
+      "n_fraud": 400,
+      "detected": 76,
+      "detection": 0.19,
+      "overfinancing": 76.0,
+      "detected_overfinancing": 76.0
+    },
+    {
+      "penetration": 0.1,
+      "pieces": 4,
+      "exposure_check": false,
+      "n_legit": 1889,
+      "fp": 0,
+      "fp_rate": 0.0,
+      "n_fraud": 400,
+      "detected": 0,
+      "detection": 0.0,
+      "overfinancing": NaN,
+      "detected_overfinancing": NaN
+    },
+    {
+      "penetration": 0.1,
+      "pieces": 4,
+      "exposure_check": true,
+      "n_legit": 1889,
+      "fp": 0,
+      "fp_rate": 0.0,
+      "n_fraud": 400,
+      "detected": 76,
+      "detection": 0.19,
+      "overfinancing": 76.0,
+      "detected_overfinancing": 76.0
+    },
+    {
+      "penetration": 0.25,
+      "pieces": 2,
+      "exposure_check": false,
+      "n_legit": 4702,
+      "fp": 0,
+      "fp_rate": 0.0,
+      "n_fraud": 400,
+      "detected": 0,
+      "detection": 0.0,
+      "overfinancing": NaN,
+      "detected_overfinancing": NaN
+    },
+    {
+      "penetration": 0.25,
+      "pieces": 2,
+      "exposure_check": true,
+      "n_legit": 4702,
+      "fp": 0,
+      "fp_rate": 0.0,
+      "n_fraud": 400,
+      "detected": 85,
+      "detection": 0.2125,
+      "overfinancing": 85.0,
+      "detected_overfinancing": 85.0
+    },
+    {
+      "penetration": 0.25,
+      "pieces": 4,
+      "exposure_check": false,
+      "n_legit": 4702,
+      "fp": 0,
+      "fp_rate": 0.0,
+      "n_fraud": 400,
+      "detected": 0,
+      "detection": 0.0,
+      "overfinancing": NaN,
+      "detected_overfinancing": NaN
+    },
+    {
+      "penetration": 0.25,
+      "pieces": 4,
+      "exposure_check": true,
+      "n_legit": 4702,
+      "fp": 0,
+      "fp_rate": 0.0,
+      "n_fraud": 400,
+      "detected": 85,
+      "detection": 0.2125,
+      "overfinancing": 85.0,
+      "detected_overfinancing": 85.0
+    },
+    {
+      "penetration": 0.5,
+      "pieces": 2,
+      "exposure_check": false,
+      "n_legit": 9433,
+      "fp": 0,
+      "fp_rate": 0.0,
+      "n_fraud": 400,
+      "detected": 0,
+      "detection": 0.0,
+      "overfinancing": NaN,
+      "detected_overfinancing": NaN
+    },
+    {
+      "penetration": 0.5,
+      "pieces": 2,
+      "exposure_check": true,
+      "n_legit": 9433,
+      "fp": 0,
+      "fp_rate": 0.0,
+      "n_fraud": 400,
+      "detected": 120,
+      "detection": 0.3,
+      "overfinancing": 120.0,
+      "detected_overfinancing": 120.0
+    },
+    {
+      "penetration": 0.5,
+      "pieces": 4,
+      "exposure_check": false,
+      "n_legit": 9433,
+      "fp": 0,
+      "fp_rate": 0.0,
+      "n_fraud": 400,
+      "detected": 0,
+      "detection": 0.0,
+      "overfinancing": NaN,
+      "detected_overfinancing": NaN
+    },
+    {
+      "penetration": 0.5,
+      "pieces": 4,
+      "exposure_check": true,
+      "n_legit": 9433,
+      "fp": 0,
+      "fp_rate": 0.0,
+      "n_fraud": 400,
+      "detected": 120,
+      "detection": 0.3,
+      "overfinancing": 120.0,
+      "detected_overfinancing": 120.0
+    },
+    {
+      "penetration": 0.75,
+      "pieces": 2,
+      "exposure_check": false,
+      "n_legit": 14018,
+      "fp": 0,
+      "fp_rate": 0.0,
+      "n_fraud": 400,
+      "detected": 0,
+      "detection": 0.0,
+      "overfinancing": NaN,
+      "detected_overfinancing": NaN
+    },
+    {
+      "penetration": 0.75,
+      "pieces": 2,
+      "exposure_check": true,
+      "n_legit": 14018,
+      "fp": 0,
+      "fp_rate": 0.0,
+      "n_fraud": 400,
+      "detected": 190,
+      "detection": 0.475,
+      "overfinancing": 190.0,
+      "detected_overfinancing": 190.0
+    },
+    {
+      "penetration": 0.75,
+      "pieces": 4,
+      "exposure_check": false,
+      "n_legit": 14018,
+      "fp": 0,
+      "fp_rate": 0.0,
+      "n_fraud": 400,
+      "detected": 0,
+      "detection": 0.0,
+      "overfinancing": NaN,
+      "detected_overfinancing": NaN
+    },
+    {
+      "penetration": 0.75,
+      "pieces": 4,
+      "exposure_check": true,
+      "n_legit": 14018,
+      "fp": 0,
+      "fp_rate": 0.0,
+      "n_fraud": 400,
+      "detected": 190,
+      "detection": 0.475,
+      "overfinancing": 190.0,
+      "detected_overfinancing": 190.0
+    },
+    {
+      "penetration": 1.0,
+      "pieces": 2,
+      "exposure_check": false,
+      "n_legit": 18691,
+      "fp": 1,
+      "fp_rate": 5.3501685303087046e-05,
+      "n_fraud": 400,
+      "detected": 0,
+      "detection": 0.0,
+      "overfinancing": NaN,
+      "detected_overfinancing": NaN
+    },
+    {
+      "penetration": 1.0,
+      "pieces": 2,
+      "exposure_check": true,
+      "n_legit": 18691,
+      "fp": 1,
+      "fp_rate": 5.3501685303087046e-05,
+      "n_fraud": 400,
+      "detected": 362,
+      "detection": 0.905,
+      "overfinancing": 362.0,
+      "detected_overfinancing": 362.0
+    },
+    {
+      "penetration": 1.0,
+      "pieces": 4,
+      "exposure_check": false,
+      "n_legit": 18691,
+      "fp": 1,
+      "fp_rate": 5.3501685303087046e-05,
+      "n_fraud": 400,
+      "detected": 0,
+      "detection": 0.0,
+      "overfinancing": NaN,
+      "detected_overfinancing": NaN
+    },
+    {
+      "penetration": 1.0,
+      "pieces": 4,
+      "exposure_check": true,
+      "n_legit": 18691,
+      "fp": 1,
+      "fp_rate": 5.3501685303087046e-05,
+      "n_fraud": 400,
+      "detected": 362,
+      "detection": 0.905,
+      "overfinancing": 362.0,
+      "detected_overfinancing": 362.0
+    }
+  ],
+  "e4": [
+    {
+      "op": "HMAC-SHA256 (non-oblivious baseline)",
+      "servers": 0,
+      "ms": 0.0031759500270709395,
+      "bytes_per_key_per_server": 64
+    },
+    {
+      "op": "Client blind",
+      "servers": 1,
+      "ms": 0.130099942907691,
+      "bytes_per_key_per_server": 64
+    },
+    {
+      "op": "Server evaluate (incl. point validation)",
+      "servers": 1,
+      "ms": 0.11010002344846725,
+      "bytes_per_key_per_server": 64
+    },
+    {
+      "op": "Client unblind",
+      "servers": 1,
+      "ms": 0.14519994147121906,
+      "bytes_per_key_per_server": 64
+    },
+    {
+      "op": "Full invoice check (10 keys)",
+      "servers": 1,
+      "ms": 3.932783999480307,
+      "bytes_per_key_per_server": 64
+    },
+    {
+      "op": "Full invoice check (10 keys)",
+      "servers": 2,
+      "ms": 5.36127399886027,
+      "bytes_per_key_per_server": 64
+    },
+    {
+      "op": "Full invoice check (10 keys)",
+      "servers": 3,
+      "ms": 6.752096000127494,
+      "bytes_per_key_per_server": 64
+    }
+  ],
+  "e5": [
+    {
+      "scenario": "No prior knowledge",
+      "amount_buckets": 1227,
+      "date_buckets": 122,
+      "queries": 16769,
+      "days_at_quota": 335.38
+    },
+    {
+      "scenario": "Amount within +/-20%, due within +/-30 d",
+      "amount_buckets": 41,
+      "date_buckets": 20,
+      "queries": 98,
+      "days_at_quota": 1.96
+    },
+    {
+      "scenario": "Amount within +/-5%, due within +/-7 d",
+      "amount_buckets": 11,
+      "date_buckets": 5,
+      "queries": 8,
+      "days_at_quota": 0.16
+    }
+  ],
+  "honest_query_registration_ratios": [
+    1.0002675227394329,
+    1.0,
+    1.0,
+    1.0,
+    1.0
+  ],
+  "samples": {
+    "e1": 2000,
+    "e2_sweep": 1000,
+    "e3_frauds": 400,
+    "e4_iters": 2000
+  }
+}

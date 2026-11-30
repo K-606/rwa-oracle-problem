@@ -1,0 +1,8 @@
+op,servers,ms,bytes_per_key_per_server
+HMAC-SHA256 (non-oblivious baseline),0,0.0031759500270709395,64
+Client blind,1,0.130099942907691,64
+Server evaluate (incl. point validation),1,0.11010002344846725,64
+Client unblind,1,0.14519994147121906,64
+Full invoice check (10 keys),1,3.932783999480307,64
+Full invoice check (10 keys),2,5.36127399886027,64
+Full invoice check (10 keys),3,6.752096000127494,64

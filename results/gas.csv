@@ -1,0 +1,8 @@
+operation,execution_gas
+mint (first),399868
+mint (subsequent),342108
+mint (rejected duplicate),39838
+challenge (void + slash 2 attestors),86317
+finalize,30463
+transfer,64599
+settle,54673

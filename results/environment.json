@@ -1,0 +1,44 @@
+{
+  "run_all": {
+    "utc_time": "2026-11-30T09:58:41+00:00",
+    "python": "3.14.10",
+    "platform": "Windows-11-10.0.26200-SP0",
+    "machine": "AMD64",
+    "cpu_count": 8,
+    "packages": {
+      "numpy": "2.5.3",
+      "pandas": "3.0.5",
+      "matplotlib": "3.11.2"
+    },
+    "libsodium": "1.0.20",
+    "seeds": {
+      "book": 7,
+      "e1_detection": 11,
+      "e2_sweep": 12,
+      "e3_split": 13,
+      "e6_dictionary": 21
+    },
+    "book_sha256": "a34aa3ad8ace0ee6cfe5f56e1f7f4fd39909e03bcba7a6ed57f51d6864e718c3"
+  },
+  "dictionary_attack": {
+    "utc_time": "2026-11-30T10:00:11+00:00",
+    "python": "3.14.10",
+    "platform": "Windows-11-10.0.26200-SP0",
+    "machine": "AMD64",
+    "cpu_count": 8,
+    "packages": {
+      "numpy": "2.5.3",
+      "pandas": "3.0.5",
+      "matplotlib": "3.11.2"
+    },
+    "libsodium": "1.0.20",
+    "seeds": {
+      "book": 7,
+      "e1_detection": 11,
+      "e2_sweep": 12,
+      "e3_split": 13,
+      "e6_dictionary": 21
+    },
+    "book_sha256": "a34aa3ad8ace0ee6cfe5f56e1f7f4fd39909e03bcba7a6ed57f51d6864e718c3"
+  }
+}

@@ -1,0 +1,49 @@
+group,manipulation,scheme,detected,n,rate,ci_lo,ci_hi
+confirmable,Identical resubmission,Exact document hash,2000,2000,1.0,0.9980828823994873,1.0
+confirmable,Identical resubmission,Key-field hash,2000,2000,1.0,0.9980828823994873,1.0
+confirmable,Identical resubmission,"Anchored, exact",2000,2000,1.0,0.9980828823994873,1.0
+confirmable,Identical resubmission,"Anchored, bucketed (eps=0.01, W=3d)",2000,2000,1.0,0.9980828823994873,1.0
+confirmable,Reformatted names/IDs/dates,Exact document hash,0,2000,0.0,0.0,0.0019171176005129348
+confirmable,Reformatted names/IDs/dates,Key-field hash,2000,2000,1.0,0.9980828823994873,1.0
+confirmable,Reformatted names/IDs/dates,"Anchored, exact",2000,2000,1.0,0.9980828823994873,1.0
+confirmable,Reformatted names/IDs/dates,"Anchored, bucketed (eps=0.01, W=3d)",2000,2000,1.0,0.9980828823994873,1.0
+confirmable,New invoice number,Exact document hash,0,2000,0.0,0.0,0.0019171176005129348
+confirmable,New invoice number,Key-field hash,0,2000,0.0,0.0,0.0019171176005129348
+confirmable,New invoice number,"Anchored, exact",2000,2000,1.0,0.9980828823994873,1.0
+confirmable,New invoice number,"Anchored, bucketed (eps=0.01, W=3d)",2000,2000,1.0,0.9980828823994873,1.0
+confirmable,Reworded line items,Exact document hash,0,2000,0.0,0.0,0.0019171176005129348
+confirmable,Reworded line items,Key-field hash,2000,2000,1.0,0.9980828823994873,1.0
+confirmable,Reworded line items,"Anchored, exact",2000,2000,1.0,0.9980828823994873,1.0
+confirmable,Reworded line items,"Anchored, bucketed (eps=0.01, W=3d)",2000,2000,1.0,0.9980828823994873,1.0
+confirmable,Shifted issue date,Exact document hash,0,2000,0.0,0.0,0.0019171176005129348
+confirmable,Shifted issue date,Key-field hash,0,2000,0.0,0.0,0.0019171176005129348
+confirmable,Shifted issue date,"Anchored, exact",2000,2000,1.0,0.9980828823994873,1.0
+confirmable,Shifted issue date,"Anchored, bucketed (eps=0.01, W=3d)",2000,2000,1.0,0.9980828823994873,1.0
+confirmable,Amount changed < 1%,Exact document hash,0,2000,0.0,0.0,0.0019171176005129348
+confirmable,Amount changed < 1%,Key-field hash,0,2000,0.0,0.0,0.0019171176005129348
+confirmable,Amount changed < 1%,"Anchored, exact",0,2000,0.0,0.0,0.0019171176005129348
+confirmable,Amount changed < 1%,"Anchored, bucketed (eps=0.01, W=3d)",2000,2000,1.0,0.9980828823994873,1.0
+confirmable,Due date moved 1-3 days,Exact document hash,0,2000,0.0,0.0,0.0019171176005129348
+confirmable,Due date moved 1-3 days,Key-field hash,2000,2000,1.0,0.9980828823994873,1.0
+confirmable,Due date moved 1-3 days,"Anchored, exact",0,2000,0.0,0.0,0.0019171176005129348
+confirmable,Due date moved 1-3 days,"Anchored, bucketed (eps=0.01, W=3d)",2000,2000,1.0,0.9980828823994873,1.0
+confirmable,All of the above combined,Exact document hash,0,2000,0.0,0.0,0.0019171176005129348
+confirmable,All of the above combined,Key-field hash,0,2000,0.0,0.0,0.0019171176005129348
+confirmable,All of the above combined,"Anchored, exact",0,2000,0.0,0.0,0.0019171176005129348
+confirmable,All of the above combined,"Anchored, bucketed (eps=0.01, W=3d)",2000,2000,1.0,0.9980828823994873,1.0
+out_of_model,Split into two invoices,Exact document hash,0,2000,0.0,0.0,0.0019171176005129348
+out_of_model,Split into two invoices,Key-field hash,0,2000,0.0,0.0,0.0019171176005129348
+out_of_model,Split into two invoices,"Anchored, exact",0,2000,0.0,0.0,0.0019171176005129348
+out_of_model,Split into two invoices,"Anchored, bucketed (eps=0.01, W=3d)",0,2000,0.0,0.0,0.0019171176005129348
+out_of_model,Amount changed 5-15%,Exact document hash,0,2000,0.0,0.0,0.0019171176005129348
+out_of_model,Amount changed 5-15%,Key-field hash,0,2000,0.0,0.0,0.0019171176005129348
+out_of_model,Amount changed 5-15%,"Anchored, exact",0,2000,0.0,0.0,0.0019171176005129348
+out_of_model,Amount changed 5-15%,"Anchored, bucketed (eps=0.01, W=3d)",0,2000,0.0,0.0,0.0019171176005129348
+out_of_model,Due date moved 10-30 days,Exact document hash,0,2000,0.0,0.0,0.0019171176005129348
+out_of_model,Due date moved 10-30 days,Key-field hash,2000,2000,1.0,0.9980828823994873,1.0
+out_of_model,Due date moved 10-30 days,"Anchored, exact",0,2000,0.0,0.0,0.0019171176005129348
+out_of_model,Due date moved 10-30 days,"Anchored, bucketed (eps=0.01, W=3d)",0,2000,0.0,0.0,0.0019171176005129348
+out_of_model,Affiliate seller entity,Exact document hash,0,2000,0.0,0.0,0.0019171176005129348
+out_of_model,Affiliate seller entity,Key-field hash,0,2000,0.0,0.0,0.0019171176005129348
+out_of_model,Affiliate seller entity,"Anchored, exact",0,2000,0.0,0.0,0.0019171176005129348
+out_of_model,Affiliate seller entity,"Anchored, bucketed (eps=0.01, W=3d)",0,2000,0.0,0.0,0.0019171176005129348
