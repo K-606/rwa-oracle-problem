@@ -1,0 +1,5 @@
+# Exact versions used to produce the results in the paper (see results/environment.json).
+# Python 3.13.18; system library libsodium 1.0.18 (see README for installation).
+numpy==2.5.3
+pandas==3.0.5
+matplotlib==3.11.2

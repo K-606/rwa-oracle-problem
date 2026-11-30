@@ -1,0 +1,18 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+.ipynb_checkpoints/
+
+# Foundry build output and installed libraries (installed by the README steps)
+src/contracts/out/
+src/contracts/cache/
+src/contracts/broadcast/
+src/contracts/lib/
+src/contracts/gas-results/*.csv
+
+# The paper is submitted separately; only its generated numbers are produced here
+paper/
+
+# Secrets
+.env
