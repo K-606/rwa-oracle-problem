@@ -4,8 +4,7 @@ Code and data for the paper *"Anchored Fingerprints: Privacy-Preserving Duplicat
 Detection for Tokenized Invoices"* by Kamila Tokubayeva (Nazarbayev University).
 
 Every number, table and figure in the paper is produced by the scripts in this repository.
-The paper itself is submitted separately; `src/experiments/paper_numbers.py` writes every
-number and table it reports to `paper/generated/*.tex`.
+
 
 ## Layout
 
