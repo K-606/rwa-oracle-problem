@@ -81,21 +81,6 @@ Then run `python -m experiments.paper_numbers` again (PowerShell) so the gas tab
 regenerated. If your Foundry version rejects `--no-git`, run the two `forge install`
 commands without it.
 
-### Linux / macOS
-
-```bash
-git clone https://github.com/K-606/rwa-oracle-problem.git
-cd rwa-oracle-problem
-python3 -m venv .venv && . .venv/bin/activate
-pip install -r requirements.txt
-
-make            # data -> tests -> experiments -> paper numbers (paper/generated/*.tex)
-make gas        # Foundry: installs forge-std v1.9.4 + OpenZeppelin v5.1.0, writes results/gas.csv
-make numbers    # regenerate the paper numbers including gas
-```
-
-`make contracts-test` runs `forge build` and `forge test`.
-
 ### What reproduces exactly and what does not
 
 * The data set and the detection, false-positive, split, probing and dictionary-attack
@@ -116,16 +101,6 @@ The fingerprint schemes, registry, exposure check, data generator, experiments a
 token's mint/challenge/slash logic are my own. No cryptographic primitive is implemented in
 this repository. OpenZeppelin and forge-std are not committed; the steps above install them
 into `src/contracts/lib/`.
-
-## Optional: testnet deployment
-
-Not needed to reproduce the paper.
-
-```bash
-cd src/contracts
-export SEPOLIA_RPC_URL=...  PRIVATE_KEY=0x...
-forge script script/Deploy.s.sol --rpc-url sepolia --broadcast
-```
 
 ## Licence
 
